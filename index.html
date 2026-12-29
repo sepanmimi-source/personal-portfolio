@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111116">
+    <meta name="description" content="پورتفولیوی شخصی">
+    <title>نمونه‌کار</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipContent">رفتن به محتوای اصلی</a>
+    <div class="reading-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" data-i18n-aria="brandHome" aria-label="رفتن به بالای صفحه">
+        <span class="brand-emblem" aria-hidden="true">✳</span>
+        <span data-field="profile.name"></span>
+      </a>
+      <button class="language-toggle" id="language-toggle" type="button" aria-pressed="true" data-i18n-aria="languageToggle">
+        <span>فارسی</span><span class="language-divider" aria-hidden="true">/</span><span>English</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="menuOpen" aria-label="باز کردن ناوبری">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-i18n-aria="mainNavigation" aria-label="ناوبری اصلی">
+        <a href="#about" data-i18n="navAbout">درباره</a>
+        <a href="#story" data-i18n="navStory">داستان</a>
+        <a href="#interests" data-i18n="navInterests">علایق</a>
+        <a href="#work" data-i18n="navWork">نمونه‌کارها</a>
+        <a href="#journey" data-i18n="navJourney">مسیر من</a>
+        <a class="nav-contact" href="#contact"><span data-i18n="navContact">ارتباط</span><span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal-dot"></span><span data-field="profile.availability"></span></p>
+          <p class="hero-overline"><span data-i18n="personalArchive">روایت شخصی</span><span aria-hidden="true">/</span><span data-field="profile.role"></span></p>
+          <h1 id="hero-title" data-field="profile.headline"></h1>
+          <p class="hero-intro" data-field="profile.intro"></p>
+          <div class="hero-identity">
+            <span class="identity-name" data-field="profile.name"></span>
+            <span class="identity-divider" aria-hidden="true"></span>
+            <span data-field="profile.location"></span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-bright" href="#work"><span data-i18n="exploreWork">دیدن کارها</span><span aria-hidden="true">↓</span></a>
+            <a class="quiet-link" href="#about"><span data-i18n="aboutMe">کمی درباره‌ی من</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-coordinate"><span data-i18n="scrollExplore">برای کشف بیشتر پیمایش کن</span><span class="coordinate-rule"></span><span data-i18n="sectionCount">۰۱ — ۰۸</span></p>
+        </div>
+
+        <div class="hero-stage">
+          <div class="stage-halo stage-halo-a"></div>
+          <div class="stage-halo stage-halo-b"></div>
+          <div class="stage-crosshair crosshair-top" aria-hidden="true">+</div>
+          <div class="stage-crosshair crosshair-bottom" aria-hidden="true">+</div>
+          <div class="portrait-mat">
+            <div class="portrait-corner corner-tl"></div><div class="portrait-corner corner-br"></div>
+            <div class="portrait-window">
+              <img class="profile-image" alt="" hidden>
+              <div class="portrait-fallback" aria-hidden="true">
+                <span class="fallback-orbit orbit-one"></span>
+                <span class="fallback-orbit orbit-two"></span>
+                <span class="fallback-initials" data-field="profile.initials"></span>
+                <span class="fallback-caption" data-i18n="yourPortrait">تصویر شما</span>
+              </div>
+            </div>
+            <div class="portrait-index"><span data-i18n="portraitFigure">قاب ۰۱</span><span data-field="profile.role"></span></div>
+          </div>
+          <div class="floating-coordinate coordinate-focus">
+            <span class="coordinate-label" data-i18n="inFocus">در کانون توجه</span>
+            <span data-field="profile.focus"></span>
+          </div>
+          <div class="floating-coordinate coordinate-location">
+            <span class="coordinate-pin" aria-hidden="true">✳</span>
+            <span data-field="profile.location"></span>
+          </div>
+          <span class="stage-vertical-label" aria-hidden="true" data-i18n="manyThings">از چیزهای بسیار ساخته شده</span>
+        </div>
+      </section>
+
+      <div class="ticker" data-i18n-aria="tickerLabel" aria-label="چیزهایی که برایم مهم‌اند">
+        <div class="ticker-track" data-list="ticker"></div>
+      </div>
+
+      <section class="about-section section-shell section-space" id="about" aria-labelledby="about-heading">
+        <div class="section-aside">
+          <span class="section-index" data-i18n="aboutIndex">۰۱ / خودِ من</span>
+          <span class="aside-mark" aria-hidden="true">✳</span>
+        </div>
+        <div class="about-layout">
+          <div class="section-intro">
+            <p class="eyebrow" data-i18n="aboutEyebrow">فراتر از معرفی کوتاه</p>
+            <h2 id="about-heading" data-field="about.heading"></h2>
+          </div>
+          <div class="about-copy">
+            <p class="about-lead" data-field="about.summary"></p>
+            <div class="prose-list" data-list="about.paragraphs"></div>
+            <div class="about-signoff">
+              <span class="signoff-symbol" aria-hidden="true">↳</span>
+              <span data-field="about.signature"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section section-space" id="story" aria-labelledby="story-heading">
+        <div class="section-shell">
+          <div class="section-topline">
+            <div>
+              <p class="eyebrow" data-i18n="storyEyebrow">نقطه‌های به‌هم‌پیوسته</p>
+              <h2 id="story-heading" data-field="story.heading"></h2>
+            </div>
+            <span class="section-index" data-i18n="storyIndex">۰۲ / داستان من</span>
+          </div>
+          <div class="story-rail" data-list="story.entries"></div>
+        </div>
+      </section>
+
+      <section class="interests-section section-shell section-space" id="interests" aria-labelledby="interests-heading">
+        <div class="section-topline">
+          <div>
+            <p class="eyebrow" data-i18n="interestsEyebrow">جرقه‌های پشت کارها</p>
+            <h2 id="interests-heading" data-field="interests.heading"></h2>
+          </div>
+          <span class="section-index" data-i18n="interestsIndex">۰۳ / کنجکاوی‌ها</span>
+        </div>
+        <div class="interest-layout">
+          <div class="interest-feature">
+            <span class="feature-asterisk" aria-hidden="true">✳</span>
+            <p class="eyebrow" data-i18n="interestFeatureLabel">چیزهایی که همیشه به آن‌ها برمی‌گردم</p>
+            <p data-field="interests.intro"></p>
+            <span class="feature-caption" data-i18n="interestCaption">صورت فلکیِ علایق من</span>
+          </div>
+          <div class="interest-cards" data-list="interests.items"></div>
+        </div>
+        <div class="hobbies-wrap">
+          <div class="hobbies-heading">
+            <p class="eyebrow" data-i18n="hobbiesEyebrow">بیرون از ساعت کار</p>
+            <h3 data-field="hobbies.heading"></h3>
+          </div>
+          <div class="hobby-list" data-list="hobbies.items"></div>
+        </div>
+      </section>
+
+      <section class="skills-section section-space" id="skills" aria-labelledby="skills-heading">
+        <div class="section-shell">
+          <div class="skills-heading section-topline">
+            <div>
+              <p class="eyebrow" data-i18n="skillsEyebrow">ابزارهای جعبه‌ابزار من</p>
+              <h2 id="skills-heading" data-field="skills.heading"></h2>
+            </div>
+            <p class="skills-intro" data-field="skills.intro"></p>
+          </div>
+          <div class="skills-grid" data-list="skills.items"></div>
+        </div>
+      </section>
+
+      <section class="work-section section-shell section-space" id="work" aria-labelledby="work-heading">
+        <div class="section-topline">
+          <div>
+            <p class="eyebrow" data-i18n="workEyebrow">چند ایده که واقعی شدند</p>
+            <h2 id="work-heading" data-field="projects.heading"></h2>
+          </div>
+          <span class="section-index" data-i18n="workIndex">۰۴ / کارهای منتخب</span>
+        </div>
+        <div class="project-grid" data-list="projects.items"></div>
+      </section>
+
+      <section class="journey-section section-space" id="journey" aria-labelledby="journey-heading">
+        <div class="section-shell">
+          <div class="section-topline">
+            <div>
+              <p class="eyebrow" data-i18n="journeyEyebrow">نقطه‌های عطف و حرکت رو به جلو</p>
+              <h2 id="journey-heading" data-field="journey.heading"></h2>
+            </div>
+            <span class="section-index" data-i18n="journeyIndex">۰۵ / مسیر</span>
+          </div>
+          <div class="journey-columns">
+            <div class="journey-column">
+              <div class="column-heading"><span class="column-symbol" aria-hidden="true">↗</span><h3 data-i18n="education">تحصیلات</h3></div>
+              <div class="journey-list" data-list="education"></div>
+            </div>
+            <div class="journey-column achievement-column">
+              <div class="column-heading"><span class="column-symbol" aria-hidden="true">✦</span><h3 data-i18n="achievements">دستاوردها</h3></div>
+              <div class="journey-list" data-list="achievements"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="goals-section section-shell section-space" id="goals" aria-labelledby="goals-heading">
+        <div class="goals-banner">
+          <div class="goals-heading">
+            <p class="eyebrow" data-i18n="goalsEyebrow">نگاهی به آینده</p>
+            <h2 id="goals-heading" data-field="goals.heading"></h2>
+            <p data-field="goals.intro"></p>
+          </div>
+          <div class="goals-mark" aria-hidden="true"><span>↗</span><i></i><b></b></div>
+        </div>
+        <div class="goal-list" data-list="goals.items"></div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+        <div class="contact-orbit" aria-hidden="true"><span>✳</span><i></i><b></b></div>
+        <div class="section-shell contact-content">
+          <p class="eyebrow" data-i18n="contactEyebrow">فصل بعدی می‌تواند از اینجا شروع شود</p>
+          <h2 id="contact-heading" data-field="contact.heading"></h2>
+          <p class="contact-message" data-field="contact.message"></p>
+          <a class="button button-bright contact-button" data-link="contact.email">
+            <span data-field="contact.label"></span><span aria-hidden="true">↗</span>
+          </a>
+          <div class="social-links" data-list="socials" data-i18n-aria="socialLinks" aria-label="پیوندهای شبکه‌های اجتماعی"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand footer-brand" href="#home"><span class="brand-emblem" aria-hidden="true">✳</span><span data-field="profile.name"></span></a>
+      <span class="footer-note" data-i18n="footerNote">نمونه‌کاری زنده و در حال رشد</span>
+      <a class="back-top" href="#home"><span data-i18n="backToTop">بازگشت به بالا</span> ↑</a>
+    </footer>
+    <p class="load-error" role="alert" data-i18n="loadError" hidden>اطلاعات پورتفولیو بارگذاری نشد. معتبر بودن data.json و اجرای سایت با وب‌سرور را بررسی کن.</p>
+  </body>
+</html>

@@ -1,0 +1,614 @@
+{
+  "_راهنما": {
+    "title": "راهنمای کامل ویرایش پورتفولیو",
+    "intro": "برای شخصی‌سازی سایت فقط همین فایل data.json را ویرایش کن؛ لازم نیست index.html یا style.css یا script.js را تغییر بدهی. هر متنی که الان شبیه نمونه است، جای‌نگهدار است و اطلاعات واقعی شما نیست. نمونه‌های داخل این راهنما فقط آموزشی‌اند.",
+    "steps": [
+      "فایل data.json را با VS Code باز کن.",
+      "مقدار داخل دابل‌کوتیشن را عوض کن و دابل‌کوتیشن‌های اطرافش را نگه دار؛ مثلاً مقدار \"Your Name\" را با نام خودت جایگزین کن.",
+      "ساختار آکولادها و کروشه‌ها را دست‌نخورده نگه دار. بین دو مورد پشت سر هم ویرگول بگذار، اما بعد از آخرین مورد ویرگول نگذار.",
+      "فایل را ذخیره کن و سایت را با Live Server یا یک وب‌سرور محلی باز/تازه‌سازی کن. بازکردن مستقیم index.html ممکن است اجازه‌ی خواندن data.json را ندهد.",
+      "برای حذف یک مورد، کل بلوک آن را از داخل کروشه‌ی همان فهرست پاک کن؛ برای حذف اختیاری‌ها می‌توانی فهرست را خالی بگذاری: []."
+    ],
+    "fields": {
+      "profile.name": {
+        "required": "بله",
+        "meaning": "نامی که کنار نشان سایت، پایین صفحه و در عنوان مرورگر می‌آید.",
+        "enter": "نام نمایشی خودت را به صورت متن وارد کن.",
+        "example": "نمونه‌ی آموزشی: «آرمان رضایی»"
+      },
+      "profile.initials": {
+        "required": "خیر",
+        "meaning": "حروف یا نشانی کوتاه داخل تصویر جایگزین، وقتی عکس پروفایل نداری.",
+        "enter": "یک یا دو حرف کوتاه وارد کن؛ اگر خالی باشد، نامت به عنوان جایگزین استفاده می‌شود.",
+        "example": "نمونه‌ی آموزشی: «AR»"
+      },
+      "profile.role": {
+        "required": "خیر",
+        "meaning": "حوزه یا عنوان کوتاهی که کنار معرفی و قاب عکس نمایش داده می‌شود.",
+        "enter": "عنوانی ساده و دقیق بنویس؛ لازم نیست عنوان شغلی رسمی باشد.",
+        "example": "نمونه‌ی آموزشی: «طراح محصول دیجیتال»"
+      },
+      "profile.location": {
+        "required": "خیر",
+        "meaning": "شهر یا منطقه‌ای که در بخش معرفی نمایش داده می‌شود.",
+        "enter": "فقط مکانی را بنویس که مایل هستی عمومی باشد.",
+        "example": "نمونه‌ی آموزشی: «شیراز، ایران»"
+      },
+      "profile.availability": {
+        "required": "خیر",
+        "meaning": "یک وضعیت کوتاه مثل آمادگی برای همکاری که بالای صفحه می‌آید.",
+        "enter": "وضعیت فعلی‌ات را بنویس؛ اگر نمی‌خواهی این پیام باشد، مقدار را خالی کن.",
+        "example": "نمونه‌ی آموزشی: «برای پروژه‌های تازه در دسترس هستم»"
+      },
+      "profile.headline": {
+        "required": "بله",
+        "meaning": "تیتر بزرگ و اصلی صفحه؛ اولین جمله‌ای است که بازدیدکننده می‌بیند.",
+        "enter": "یک جمله‌ی کوتاه با لحن خودت بنویس. برای شکستن خط، از \\n استفاده نکن؛ تیتر خودش متناسب با صفحه می‌شکند.",
+        "example": "نمونه‌ی آموزشی: «ایده‌های پیچیده را به تجربه‌های ساده تبدیل می‌کنم.»"
+      },
+      "profile.intro": {
+        "required": "بله",
+        "meaning": "معرفی کوتاه زیر تیتر اصلی.",
+        "enter": "در یک یا دو جمله بگو چه کار می‌کنی و چه چیزی برایت مهم است.",
+        "example": "نمونه‌ی آموزشی: «روی طراحی محصول‌های دیجیتال کار می‌کنم و به جزئیات انسانی تجربه‌ها اهمیت می‌دهم.»"
+      },
+      "profile.focus": {
+        "required": "خیر",
+        "meaning": "موضوع یا مهارتی که این روزها روی آن تمرکز داری؛ در کارت شناور کنار عکس می‌آید.",
+        "enter": "یک عبارت کوتاه بنویس؛ در صورت خالی‌بودن این کارت پنهان می‌شود.",
+        "example": "نمونه‌ی آموزشی: «یادگیری طراحی تعاملی»"
+      },
+      "profile.image": {
+        "required": "خیر",
+        "meaning": "نام فایل عکس پروفایل اختیاری.",
+        "enter": "فایل عکس را مستقیماً کنار چهار فایل اصلی در ریشه‌ی پروژه بگذار و فقط نام فایل را بنویس. اگر مقدار خالی باشد یا عکس پیدا نشود، طرح جایگزین شیک نمایش داده می‌شود.",
+        "example": "نمونه‌ی آموزشی: «arman-photo.jpg»"
+      },
+      "about.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش معرفی خودت.",
+        "enter": "عنوانی کوتاه و شخصی انتخاب کن.",
+        "example": "نمونه‌ی آموزشی: «اول آدمم، بعد عنوان شغلی»"
+      },
+      "about.summary": {
+        "required": "خیر",
+        "meaning": "جمله‌ی برجسته و اصلی درباره‌ی خودت.",
+        "enter": "یک تا سه جمله درباره‌ی رویکرد یا ارزش‌هایت بنویس.",
+        "example": "نمونه‌ی آموزشی: «دوست دارم چیزهایی بسازم که هم کاربردی باشند و هم حس خوبی منتقل کنند.»"
+      },
+      "about.paragraphs": {
+        "required": "خیر",
+        "meaning": "فهرست پاراگراف‌های بیشتر برای بخش درباره‌ی من.",
+        "enter": "هر پاراگراف را داخل یک دابل‌کوتیشن جدا بنویس. برای پاراگراف تازه، یک رشته‌ی دیگر به همین فهرست اضافه کن.",
+        "example": "نمونه‌ی یک مورد: «از ترکیب پژوهش، خلاقیت و آزمودن ایده‌ها انرژی می‌گیرم.»"
+      },
+      "about.signature": {
+        "required": "خیر",
+        "meaning": "یک جمله‌ی کوتاه پایانی در بخش درباره‌ی من.",
+        "enter": "یک عبارت کوتاه با لحن خودت بنویس؛ برای حذفش مقدار را خالی بگذار.",
+        "example": "نمونه‌ی آموزشی: «همیشه جا برای یک سؤال بهتر هست.»"
+      },
+      "story.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش داستان شخصی.",
+        "enter": "عنوانی کوتاه انتخاب کن.",
+        "example": "نمونه‌ی آموزشی: «مسیر من از کجا شروع شد»"
+      },
+      "journey.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش تحصیلات و دستاوردها.",
+        "enter": "یک عنوان کوتاه برای کنار هم قرارگرفتن مسیر یادگیری و افتخارها بنویس.",
+        "example": "نمونه‌ی آموزشی: «چیزهایی که در مسیر یاد گرفتم»"
+      },
+      "story.entries": {
+        "required": "خیر",
+        "meaning": "نقطه‌های مهم داستان یا مسیر زندگی و کاری‌ات.",
+        "enter": "هر نقطه یک شیء با period، title و description است. مورد جدید را داخل کروشه اضافه کن و بین اشیا ویرگول بگذار.",
+        "example": "نمونه: { \"period\": \"۱۴۰۲\", \"title\": \"شروع مسیر طراحی\", \"description\": \"با ساخت پروژه‌های کوچک، علاقه‌ام به تجربه‌ی کاربری را جدی‌تر دنبال کردم.\" }"
+      },
+      "story.entries.period": {
+        "required": "خیر",
+        "meaning": "زمان یا بازه‌ی آن اتفاق.",
+        "enter": "سال یا بازه را به صورت متن بنویس.",
+        "example": "نمونه‌ی آموزشی: «۱۴۰۱ تا ۱۴۰۳»"
+      },
+      "story.entries.title": {
+        "required": "بله",
+        "meaning": "عنوان کوتاه اتفاق یا دوره.",
+        "enter": "رویداد را در چند کلمه نام‌گذاری کن.",
+        "example": "نمونه‌ی آموزشی: «اولین تجربه‌ی تیمی»"
+      },
+      "story.entries.description": {
+        "required": "خیر",
+        "meaning": "شرح اتفاق و دلیل اهمیتش برایت.",
+        "enter": "یک یا دو جمله بنویس.",
+        "example": "نمونه‌ی آموزشی: «برای اولین بار ایده‌ای را با چند نفر دیگر به محصول قابل استفاده تبدیل کردیم.»"
+      },
+      "interests.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش علایق.",
+        "enter": "عنوان کوتاهی با لحن خودت بنویس.",
+        "example": "نمونه‌ی آموزشی: «چیزهایی که ذهنم را روشن می‌کنند»"
+      },
+      "interests.intro": {
+        "required": "خیر",
+        "meaning": "توضیح کوچک کنار کارت‌های علاقه‌مندی.",
+        "enter": "یک جمله درباره‌ی نقش علایقت در زندگی یا کارت بنویس.",
+        "example": "نمونه‌ی آموزشی: «بیرون از کار هم همیشه دنبال الگوها، داستان‌ها و ایده‌های تازه‌ام.»"
+      },
+      "interests.items": {
+        "required": "خیر",
+        "meaning": "موضوع‌هایی که واقعاً به آن‌ها علاقه داری.",
+        "enter": "برای هر علاقه یک شیء با name، reason و symbol بساز. برای مورد بیشتر یک شیء دیگر اضافه کن.",
+        "example": "نمونه: { \"name\": \"عکاسی خیابانی\", \"reason\": \"دیدن داستان‌های کوچک در اتفاق‌های روزمره\", \"symbol\": \"◉\" }"
+      },
+      "interests.items.name": {
+        "required": "بله",
+        "meaning": "نام علاقه یا موضوع.",
+        "enter": "عنوانی کوتاه وارد کن.",
+        "example": "نمونه‌ی آموزشی: «عکاسی خیابانی»"
+      },
+      "interests.items.reason": {
+        "required": "خیر",
+        "meaning": "چرا آن موضوع برایت جذاب است.",
+        "enter": "یک دلیل واقعی و کوتاه بنویس.",
+        "example": "نمونه‌ی آموزشی: «پیداکردن داستان در لحظه‌های معمولی»"
+      },
+      "interests.items.symbol": {
+        "required": "خیر",
+        "meaning": "نشانه‌ی تزئینی کوچک برای کارت علاقه.",
+        "enter": "یک نماد ساده یا ایموجی وارد کن؛ خالی‌گذاشتنش هم اشکالی ندارد.",
+        "example": "نمونه‌ی آموزشی: «◉»"
+      },
+      "hobbies.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش سرگرمی‌ها و کارهای بیرون از کار.",
+        "enter": "عنوانی کوتاه بنویس.",
+        "example": "نمونه‌ی آموزشی: «بیرون از صفحه‌ی نمایش»"
+      },
+      "hobbies.items": {
+        "required": "خیر",
+        "meaning": "سرگرمی‌ها یا کارهایی که برای لذت شخصی انجام می‌دهی.",
+        "enter": "هر سرگرمی یک شیء با name و description است. موارد بیشتری را به همین فهرست اضافه کن.",
+        "example": "نمونه: { \"name\": \"پیاده‌روی\", \"description\": \"کشف مسیرهای تازه و گوش‌دادن به پادکست\" }"
+      },
+      "hobbies.items.name": {
+        "required": "بله",
+        "meaning": "نام سرگرمی.",
+        "enter": "نام کوتاه کار را بنویس.",
+        "example": "نمونه‌ی آموزشی: «آشپزی»"
+      },
+      "hobbies.items.description": {
+        "required": "خیر",
+        "meaning": "توضیحی درباره‌ی اینکه چطور از این سرگرمی لذت می‌بری.",
+        "enter": "یک جمله‌ی ساده بنویس.",
+        "example": "نمونه‌ی آموزشی: «آزمودن دستورهای تازه برای دوستانم»"
+      },
+      "skills.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش مهارت‌ها.",
+        "enter": "عنوان کوتاهی بنویس.",
+        "example": "نمونه‌ی آموزشی: «چیزهایی که بلدم و دوست دارم»"
+      },
+      "skills.intro": {
+        "required": "خیر",
+        "meaning": "توضیح کنار عنوان مهارت‌ها.",
+        "enter": "بگو مهارت‌هایت را چطور یاد گرفته‌ای یا چطور دوست داری از آن‌ها استفاده کنی.",
+        "example": "نمونه‌ی آموزشی: «مهارت‌هایم با تمرین، کنجکاوی و کار واقعی شکل گرفته‌اند.»"
+      },
+      "skills.items": {
+        "required": "خیر",
+        "meaning": "مهارت‌ها و توانایی‌هایی که می‌خواهی نمایش بدهی.",
+        "enter": "هر مهارت یک شیء با name، category و description است. برای افزودن، یک شیء دیگر بساز؛ برای حذف، شیء را پاک کن.",
+        "example": "نمونه: { \"name\": \"نمونه‌سازی\", \"category\": \"طراحی\", \"description\": \"ساخت نمونه‌های تعاملی برای آزمودن ایده‌ها\" }"
+      },
+      "skills.items.name": {
+        "required": "بله",
+        "meaning": "نام مهارت.",
+        "enter": "مهارت مشخصی را بنویس، نه یک صفت کلی.",
+        "example": "نمونه‌ی آموزشی: «طراحی رابط کاربری»"
+      },
+      "skills.items.category": {
+        "required": "خیر",
+        "meaning": "گروه یا زمینه‌ی مهارت.",
+        "enter": "مهارت را در گروهی مثل طراحی، پژوهش یا فنی دسته‌بندی کن.",
+        "example": "نمونه‌ی آموزشی: «طراحی»"
+      },
+      "skills.items.description": {
+        "required": "خیر",
+        "meaning": "توضیح کوتاه درباره‌ی کاربرد مهارت.",
+        "enter": "یک جمله‌ی روشن بنویس.",
+        "example": "نمونه‌ی آموزشی: «تبدیل نیازهای کاربر به جریان‌ها و صفحه‌های قابل استفاده»"
+      },
+      "projects.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش پروژه‌ها.",
+        "enter": "عنوان دلخواه کوتاهی بنویس.",
+        "example": "نمونه‌ی آموزشی: «چیزهایی که ساخته‌ام»"
+      },
+      "projects.items": {
+        "required": "خیر",
+        "meaning": "پروژه‌ها یا نمونه‌کارهایی که اجازه‌ی انتشارشان را داری.",
+        "enter": "هر پروژه یک شیء با title، category، description، year، role، url، image و tags است. برای افزودن پروژه، کل شیء را داخل همین فهرست کپی و ویرایش کن.",
+        "example": "نمونه: { \"title\": \"اپلیکیشن کتاب‌خوان\", \"category\": \"محصول دیجیتال\", \"description\": \"طراحی تجربه‌ی مطالعه برای موبایل.\", \"year\": \"۱۴۰۳\", \"role\": \"طراح\", \"url\": \"https://example.com\", \"image\": \"book-project.jpg\", \"tags\": [\"طراحی محصول\", \"نمونه‌سازی\"] }"
+      },
+      "projects.items.title": {
+        "required": "بله",
+        "meaning": "نام پروژه.",
+        "enter": "نام کوتاه و قابل فهم بنویس.",
+        "example": "نمونه‌ی آموزشی: «اپلیکیشن کتاب‌خوان»"
+      },
+      "projects.items.category": {
+        "required": "خیر",
+        "meaning": "نوع یا زمینه‌ی پروژه.",
+        "enter": "دسته‌ای مثل وب‌سایت، پژوهش یا هویت بصری وارد کن.",
+        "example": "نمونه‌ی آموزشی: «محصول دیجیتال»"
+      },
+      "projects.items.description": {
+        "required": "خیر",
+        "meaning": "شرح کوتاه مسئله، کار تو و نتیجه‌ی پروژه.",
+        "enter": "دو یا سه جمله‌ی دقیق بنویس.",
+        "example": "نمونه‌ی آموزشی: «مسیر ثبت‌نام را بازطراحی کردم تا استفاده از سرویس ساده‌تر شود.»"
+      },
+      "projects.items.year": {
+        "required": "خیر",
+        "meaning": "سال انجام پروژه.",
+        "enter": "سال را به شکل متن وارد کن.",
+        "example": "نمونه‌ی آموزشی: «۱۴۰۳»"
+      },
+      "projects.items.role": {
+        "required": "خیر",
+        "meaning": "نقش یا سهم تو در پروژه.",
+        "enter": "دقیق بنویس خودت چه کاری انجام دادی.",
+        "example": "نمونه‌ی آموزشی: «پژوهش و طراحی تجربه‌ی کاربری»"
+      },
+      "projects.items.url": {
+        "required": "خیر",
+        "meaning": "پیوند عمومی پروژه یا توضیحات بیشتر.",
+        "enter": "نشانی کامل با https:// وارد کن؛ اگر پیوندی نداری، خالی بگذار.",
+        "example": "نمونه‌ی آموزشی: «https://example.com/project»"
+      },
+      "projects.items.image": {
+        "required": "خیر",
+        "meaning": "تصویر اختیاری برای کارت پروژه.",
+        "enter": "تصویر را در ریشه‌ی پروژه قرار بده و نام فایل را بنویس. اگر خالی باشد، تصویر هنری ساخته‌شده با CSS نمایش داده می‌شود.",
+        "example": "نمونه‌ی آموزشی: «book-project.jpg»"
+      },
+      "projects.items.tags": {
+        "required": "خیر",
+        "meaning": "فهرست فناوری‌ها یا مهارت‌های استفاده‌شده در پروژه.",
+        "enter": "هر برچسب یک متن داخل دابل‌کوتیشن است؛ با ویرگول موارد بعدی را اضافه کن.",
+        "example": "نمونه: [\"طراحی محصول\", \"Figma\", \"نمونه‌سازی\"]"
+      },
+      "education": {
+        "required": "خیر",
+        "meaning": "تحصیلات، دوره‌های جدی یا آموزش‌هایی که می‌خواهی عمومی باشند.",
+        "enter": "هر مورد یک شیء با degree، institution، period و description است. ترتیب فهرست را خودت انتخاب کن.",
+        "example": "نمونه: { \"degree\": \"کارشناسی طراحی صنعتی\", \"institution\": \"دانشگاه نمونه\", \"period\": \"۱۳۹۹ تا ۱۴۰۳\", \"description\": \"تمرکز بر طراحی انسان‌محور و ساخت نمونه.\" }"
+      },
+      "education.degree": {
+        "required": "بله",
+        "meaning": "مدرک، رشته یا نام دوره.",
+        "enter": "عنوانی که مایل به انتشارش هستی بنویس.",
+        "example": "نمونه‌ی آموزشی: «کارشناسی طراحی صنعتی»"
+      },
+      "education.institution": {
+        "required": "خیر",
+        "meaning": "نام دانشگاه، مدرسه یا برگزارکننده‌ی دوره.",
+        "enter": "نام مجموعه را بنویس.",
+        "example": "نمونه‌ی آموزشی: «دانشگاه نمونه»"
+      },
+      "education.period": {
+        "required": "خیر",
+        "meaning": "بازه‌ی زمانی تحصیل یا آموزش.",
+        "enter": "سال شروع و پایان یا وضعیت جاری را بنویس.",
+        "example": "نمونه‌ی آموزشی: «۱۳۹۹ تا ۱۴۰۳»"
+      },
+      "education.description": {
+        "required": "خیر",
+        "meaning": "توضیح تکمیلی درباره‌ی تمرکز یا آموخته‌ها.",
+        "enter": "یک جمله‌ی کوتاه وارد کن.",
+        "example": "نمونه‌ی آموزشی: «تمرکز بر طراحی انسان‌محور و ساخت نمونه.»"
+      },
+      "achievements": {
+        "required": "خیر",
+        "meaning": "جایزه‌ها، دستاوردها، انتشارها یا افتخارات قابل تأیید.",
+        "enter": "هر مورد یک شیء با title، organization، year، description و url است. فقط چیزهایی را اضافه کن که واقعاً متعلق به تو هستند.",
+        "example": "نمونه: { \"title\": \"برگزیده‌ی رویداد طراحی\", \"organization\": \"جشنواره‌ی نمونه\", \"year\": \"۱۴۰۳\", \"description\": \"انتخاب‌شده در بخش طراحی محصول.\", \"url\": \"https://example.com/award\" }"
+      },
+      "achievements.title": {
+        "required": "بله",
+        "meaning": "نام دستاورد.",
+        "enter": "عنوان دقیق دستاورد را بنویس.",
+        "example": "نمونه‌ی آموزشی: «برگزیده‌ی رویداد طراحی»"
+      },
+      "achievements.organization": {
+        "required": "خیر",
+        "meaning": "سازمان، برگزارکننده یا مرجع دستاورد.",
+        "enter": "نام مجموعه را وارد کن.",
+        "example": "نمونه‌ی آموزشی: «جشنواره‌ی نمونه»"
+      },
+      "achievements.year": {
+        "required": "خیر",
+        "meaning": "سال کسب دستاورد.",
+        "enter": "سال را وارد کن.",
+        "example": "نمونه‌ی آموزشی: «۱۴۰۳»"
+      },
+      "achievements.description": {
+        "required": "خیر",
+        "meaning": "شرح کوتاه دلیل یا نتیجه‌ی دستاورد.",
+        "enter": "یک جمله‌ی روشن بنویس.",
+        "example": "نمونه‌ی آموزشی: «انتخاب‌شده در بخش طراحی محصول.»"
+      },
+      "achievements.url": {
+        "required": "خیر",
+        "meaning": "پیوندی برای تأیید یا توضیح بیشتر.",
+        "enter": "نشانی کامل با https:// وارد کن؛ در نبود پیوند خالی بگذار.",
+        "example": "نمونه‌ی آموزشی: «https://example.com/award»"
+      },
+      "goals.heading": {
+        "required": "خیر",
+        "meaning": "عنوان بخش هدف‌ها و برنامه‌های آینده.",
+        "enter": "عنوانی کوتاه بنویس.",
+        "example": "نمونه‌ی آموزشی: «به کدام سمت می‌روم؟»"
+      },
+      "goals.intro": {
+        "required": "خیر",
+        "meaning": "مقدمه‌ای کوتاه درباره‌ی جهت آینده‌ات.",
+        "enter": "یک جمله درباره‌ی چیزی که می‌خواهی یاد بگیری یا بسازی بنویس.",
+        "example": "نمونه‌ی آموزشی: «می‌خواهم کنجکاوی‌هایم را به پروژه‌های معنادار تبدیل کنم.»"
+      },
+      "goals.items": {
+        "required": "خیر",
+        "meaning": "هدف‌ها، آرزوها و مسیرهای آینده.",
+        "enter": "هر هدف یک شیء با title، horizon و description است. موردهای بیشتری را به فهرست اضافه کن.",
+        "example": "نمونه: { \"title\": \"ساخت یک محصول شخصی\", \"horizon\": \"در آینده‌ی نزدیک\", \"description\": \"از ایده تا انتشار، یک ابزار کوچک و مفید بسازم.\" }"
+      },
+      "goals.items.title": {
+        "required": "بله",
+        "meaning": "نام کوتاه هدف.",
+        "enter": "هدف را با چند کلمه مشخص کن.",
+        "example": "نمونه‌ی آموزشی: «ساخت یک محصول شخصی»"
+      },
+      "goals.items.horizon": {
+        "required": "خیر",
+        "meaning": "زمان‌بندی یا افق تقریبی هدف.",
+        "enter": "زمان را اختیاری و به زبان خودت بنویس.",
+        "example": "نمونه‌ی آموزشی: «در آینده‌ی نزدیک»"
+      },
+      "goals.items.description": {
+        "required": "خیر",
+        "meaning": "شرح هدف و دلیل اهمیتش.",
+        "enter": "یک جمله‌ی کوتاه بنویس.",
+        "example": "نمونه‌ی آموزشی: «از ایده تا انتشار، یک ابزار کوچک و مفید بسازم.»"
+      },
+      "contact.heading": {
+        "required": "خیر",
+        "meaning": "تیتر پایانی بخش ارتباط.",
+        "enter": "یک دعوت کوتاه برای شروع گفت‌وگو بنویس.",
+        "example": "نمونه‌ی آموزشی: «حاضرم درباره‌ی ایده‌ی بعدی حرف بزنیم.»"
+      },
+      "contact.message": {
+        "required": "خیر",
+        "meaning": "متن کوتاه زیر تیتر ارتباط.",
+        "enter": "بگو برای چه نوع پیام یا همکاری‌ای می‌توانند با تو تماس بگیرند.",
+        "example": "نمونه‌ی آموزشی: «برای همکاری، پرسش یا گفت‌وگوی دوستانه خوشحال می‌شوم پیام بدهی.»"
+      },
+      "contact.label": {
+        "required": "خیر",
+        "meaning": "متن روی دکمه‌ی ایمیل.",
+        "enter": "یک برچسب کوتاه انتخاب کن.",
+        "example": "نمونه‌ی آموزشی: «ارسال ایمیل»"
+      },
+      "contact.email": {
+        "required": "خیر",
+        "meaning": "نشانی ایمیلی که دکمه‌ی تماس به آن پیام می‌فرستد.",
+        "enter": "ایمیل عمومی خودت را وارد کن. تا وقتی خالی است، دکمه غیرفعال می‌ماند.",
+        "example": "نمونه‌ی آموزشی: «hello@example.com»"
+      },
+      "socials": {
+        "required": "خیر",
+        "meaning": "پیوند شبکه‌های اجتماعی یا صفحه‌های حرفه‌ای.",
+        "enter": "هر مورد یک شیء با platform، label و url است. اگر url خالی باشد، آن پیوند در سایت نشان داده نمی‌شود.",
+        "example": "نمونه: { \"platform\": \"GitHub\", \"label\": \"گیت‌هاب\", \"url\": \"https://github.com/your-name\" }"
+      },
+      "socials.platform": {
+        "required": "بله",
+        "meaning": "نام سرویس؛ برای شناسایی و نگهداری منظم داده.",
+        "enter": "نام سرویس را وارد کن.",
+        "example": "نمونه‌ی آموزشی: «GitHub»"
+      },
+      "socials.label": {
+        "required": "خیر",
+        "meaning": "متنی که بازدیدکننده روی پیوند می‌بیند.",
+        "enter": "نام کوتاه شبکه یا نام نمایشی دلخواه را بنویس.",
+        "example": "نمونه‌ی آموزشی: «گیت‌هاب»"
+      },
+      "socials.url": {
+        "required": "برای نمایش پیوند، بله",
+        "meaning": "نشانی دقیق صفحه‌ی خودت در آن سرویس.",
+        "enter": "نشانی کامل با https:// وارد کن؛ از لینک صفحه‌ی خودت استفاده کن، نه صفحه‌ی اصلی سرویس.",
+        "example": "نمونه‌ی آموزشی: «https://github.com/your-name»"
+      }
+    },
+    "collections": {
+      "howToAdd": "برای افزودن مورد به هر فهرست، داخل کروشه‌ی همان فهرست برو، یک ویرگول بعد از مورد قبلی بگذار و یک شیء تازه را با همان نام فیلدها اضافه کن. از نمونه‌ی همان فهرست کمک بگیر.",
+      "howToRemove": "برای حذف مورد، کل شیء بین { و } را پاک کن. اگر مورد اول یا آخر را پاک می‌کنی، ویرگول اضافه‌ی کنارش را هم بردار تا JSON معتبر بماند.",
+      "emptyLists": "برای پنهان‌کردن همه‌ی موارد یک بخش، مقدار فهرست را به [] تغییر بده. سایت پیام کوتاه و بی‌طرفانه‌ی خالی‌بودن بخش نشان می‌دهد.",
+      "imageFiles": "عکس پروفایل و عکس پروژه را در همان ریشه‌ای بگذار که index.html، style.css، script.js و data.json هستند. فقط نام فایل را وارد کن؛ مثلاً portrait.jpg. فایل‌های jpg، png، webp و gif قابل استفاده‌اند."
+    }
+  },
+  "profile": {
+    "name": "Your Name",
+    "initials": "YN",
+    "role": "Your role or field",
+    "location": "Your city, country",
+    "availability": "Write your current availability",
+    "headline": "Write a headline that feels like you.",
+    "intro": "Introduce yourself in one or two sentences. Share what you do and what matters to you.",
+    "focus": "What you are exploring lately",
+    "image": ""
+  },
+  "about": {
+    "heading": "A little more human.",
+    "summary": "Write the clearest, most honest short version of who you are beyond a job title.",
+    "paragraphs": [
+      "Share a little about your background, the way you think, and what gives your work meaning.",
+      "Add a detail, value, or lesson that helps people understand your point of view."
+    ],
+    "signature": "Add a line that sounds unmistakably like you."
+  },
+  "story": {
+    "heading": "The path, not just the title.",
+    "entries": [
+      {
+        "period": "A year or chapter",
+        "title": "A turning point in your story",
+        "description": "Describe an experience, decision, or lesson that shaped the person you are today."
+      },
+      {
+        "period": "Another chapter",
+        "title": "Another meaningful moment",
+        "description": "Add another milestone. Keep only the details you genuinely want to share."
+      }
+    ]
+  },
+  "interests": {
+    "heading": "What keeps me curious.",
+    "intro": "Add a sentence about the topics, questions, or ideas that pull you in.",
+    "items": [
+      {
+        "name": "An interest of yours",
+        "reason": "Explain what you find fascinating about it.",
+        "symbol": "✳"
+      },
+      {
+        "name": "Another curiosity",
+        "reason": "Share why this subject matters to you.",
+        "symbol": "◌"
+      },
+      {
+        "name": "A topic you love",
+        "reason": "Connect this interest to your perspective or creative work.",
+        "symbol": "↗"
+      }
+    ]
+  },
+  "hobbies": {
+    "heading": "Little rituals, big joy.",
+    "items": [
+      {
+        "name": "A hobby you enjoy",
+        "description": "Say what you like about spending time this way."
+      },
+      {
+        "name": "Something just for fun",
+        "description": "Add a hobby, ritual, or favorite way to recharge."
+      },
+      {
+        "name": "A favorite pastime",
+        "description": "Keep it personal, specific, and true to you."
+      }
+    ]
+  },
+  "skills": {
+    "heading": "My creative toolkit.",
+    "intro": "List strengths you can stand behind. A short note adds context without needing to rate yourself.",
+    "items": [
+      {
+        "name": "A skill you use",
+        "category": "Creative",
+        "description": "Explain how you put this skill into practice."
+      },
+      {
+        "name": "A tool or capability",
+        "category": "Technical",
+        "description": "Add the kind of work you can do with it."
+      },
+      {
+        "name": "A way you work",
+        "category": "People",
+        "description": "Describe a strength that helps you collaborate or solve problems."
+      }
+    ]
+  },
+  "projects": {
+    "heading": "Experiments made tangible.",
+    "items": [
+      {
+        "title": "A project you are proud of",
+        "category": "Project type",
+        "description": "Describe the challenge, your contribution, and what changed because of your work.",
+        "year": "Year",
+        "role": "Your contribution",
+        "url": "",
+        "image": "",
+        "tags": ["Add a skill", "Add a tool"]
+      },
+      {
+        "title": "Another piece of work",
+        "category": "Project type",
+        "description": "Add another project, personal experiment, or meaningful collaboration.",
+        "year": "Year",
+        "role": "Your contribution",
+        "url": "",
+        "image": "",
+        "tags": ["Add a skill", "Add a tool"]
+      }
+    ]
+  },
+  "education": [
+    {
+      "degree": "Your degree, course, or area of study",
+      "institution": "School or learning organization",
+      "period": "Start year — end year",
+      "description": "Share a focus, subject, or useful thing you learned."
+    }
+  ],
+  "journey": {
+    "heading": "A path of learning and milestones."
+  },
+  "achievements": [
+    {
+      "title": "An achievement worth sharing",
+      "organization": "Awarding or organizing body",
+      "year": "Year",
+      "description": "Explain briefly what the recognition or milestone means.",
+      "url": ""
+    }
+  ],
+  "goals": {
+    "heading": "The things I'm moving toward.",
+    "intro": "Share ambitions that excite you. These can be big dreams, small next steps, or skills you hope to grow.",
+    "items": [
+      {
+        "title": "A goal you are working toward",
+        "horizon": "Near future",
+        "description": "Describe what you hope to make, learn, or contribute."
+      },
+      {
+        "title": "A longer-term ambition",
+        "horizon": "Someday",
+        "description": "Add a direction that gives you energy, even if the path is still taking shape."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Good things start with a hello.",
+    "message": "Write a warm invitation for people who want to talk, collaborate, or share an idea.",
+    "label": "Send me an email",
+    "email": ""
+  },
+  "socials": [
+    {
+      "platform": "LinkedIn",
+      "label": "LinkedIn",
+      "url": ""
+    },
+    {
+      "platform": "GitHub",
+      "label": "GitHub",
+      "url": ""
+    }
+  ]
+}
